@@ -1,0 +1,6 @@
+{
+  "name": "Solicitud de Examen VIH",
+  "description": "Aplicación para la automatización, previsualización y generación en PDF de la solicitud de examen de VIH para el Servicio de Salud Tarapacá y Hospital Alto Hospicio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
